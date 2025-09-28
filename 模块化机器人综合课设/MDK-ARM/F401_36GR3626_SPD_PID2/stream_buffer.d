@@ -1,0 +1,14 @@
+f401_36gr3626_spd_pid2\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c
+f401_36gr3626_spd_pid2\stream_buffer.o: D:\ARM\ARMCC\Bin\..\include\stdint.h
+f401_36gr3626_spd_pid2\stream_buffer.o: D:\ARM\ARMCC\Bin\..\include\string.h
+f401_36gr3626_spd_pid2\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+f401_36gr3626_spd_pid2\stream_buffer.o: D:\ARM\ARMCC\Bin\..\include\stddef.h
+f401_36gr3626_spd_pid2\stream_buffer.o: ../Core/Inc/FreeRTOSConfig.h
+f401_36gr3626_spd_pid2\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+f401_36gr3626_spd_pid2\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+f401_36gr3626_spd_pid2\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+f401_36gr3626_spd_pid2\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+f401_36gr3626_spd_pid2\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+f401_36gr3626_spd_pid2\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+f401_36gr3626_spd_pid2\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+f401_36gr3626_spd_pid2\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/stream_buffer.h

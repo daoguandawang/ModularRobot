@@ -1,0 +1,1 @@
+f401_36gr3626_spd_pid2\startup_stm32f401xc.o: startup_stm32f401xc.s
